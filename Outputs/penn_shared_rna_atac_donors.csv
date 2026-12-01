@@ -1,0 +1,8 @@
+"donor_id","sex_clean","age_raw","age_group"
+"Penn:Penn_F2","male",18,"Young (<40)"
+"Penn:K1485","male",78,"Old (>=60)"
+"Penn:K1584","male",22,"Young (<40)"
+"Penn:ND15755","male",65,"Old (>=60)"
+"Penn:K1488","male",81,"Old (>=60)"
+"Penn:K1727","male",40,"Middle (40-59)"
+"Penn:K1647","male",34,"Young (<40)"
